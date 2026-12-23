@@ -1,37 +1,218 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayla Tahirova | İlk Sitem</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selene Mera | Author</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --text: #1f1d1a;
+      --muted: #666058;
+      --accent: #7a2e3a;
+      --accent-hover: #5e222b;
+      --border: #e6dfd5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: Arial, sans-serif;
-      background: #f4f6f9;
-      color: #222;
+      font-family: "Inter", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
       display: flex;
       justify-content: center;
-      align-items: center;
-      height: 100vh;
-      margin: 0;
+      min-height: 100vh;
     }
-    .kart {
-      background: #fff;
-      padding: 40px;
-      border-radius: 12px;
-      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+
+    .container {
+      width: 100%;
+      max-width: 680px;
+    }
+
+    header {
       text-align: center;
-      max-width: 420px;
+      margin-bottom: 36px;
     }
-    h1 { margin-top: 0; color: #1f6feb; }
-    p { line-height: 1.6; }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.2rem, 6vw, 3.1rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .bio {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 520px;
+      margin: 0 auto 24px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 14px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      transition: background-color 0.2s ease, transform 0.15s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .section-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.5rem;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .card .genre {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .card h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
-  <div class="kart">
-    <h1>Merhaba!</h1>
-    <p>Bu benim GitHub üzerinde yayınladığım ilk web sitem.</p>
-    <p><strong>Ayla Tahirova</strong></p>
-  </div>
+  <main class="container">
+    <header>
+      <span class="tag">Sports Romance & Dramatic Thriller</span>
+      <h1>Selene Mera</h1>
+      <p class="bio">
+        Author of emotional sports romances and high-stakes dramatic thrillers.
+        Available in e-book, paperback, and hardcover.
+      </p>
+    </header>
+
+    <section class="links" aria-label="Important Links">
+      <a class="btn btn-primary" href="https://www.amazon.com" target="_blank" rel="noopener noreferrer">
+        Browse Books on Amazon
+      </a>
+      <a class="btn btn-secondary" href="https://www.goodreads.com" target="_blank" rel="noopener noreferrer">
+        Follow on Goodreads
+      </a>
+      <a class="btn btn-secondary" href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+        Connect on Instagram
+      </a>
+      <a class="btn btn-secondary" href="mailto:your-email@example.com">
+        Contact & Reader Inquiries
+      </a>
+    </section>
+
+    <h2 class="section-title">What I Write</h2>
+    <section class="grid">
+      <article class="card">
+        <span class="genre">Genre</span>
+        <h3>Sports Romance</h3>
+        <p>Rivalry, ambition, slow-burn chemistry, and unforgettable characters on and off the field.</p>
+      </article>
+      <article class="card">
+        <span class="genre">Genre</span>
+        <h3>Dramatic Thriller</h3>
+        <p>Gripping suspense, tangled secrets, and page-turning twists that stay with you long after the last chapter.</p>
+      </article>
+    </section>
+
+    <footer>
+      © 2026 Selene Mera. Built with GitHub Pages.
+    </footer>
+  </main>
 </body>
 </html>
